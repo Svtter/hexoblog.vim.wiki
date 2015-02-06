@@ -6,6 +6,9 @@ Function
 ---
 
 1. Build new blog.
+
     `Newblog` or `Newblog example`
+
 2. Deploy.
+
     `Pushpost`
